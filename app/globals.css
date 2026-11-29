@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@500;600;700;800&display=swap');
+
+:root { --ink:#17284a; --orange:#ef5a25; --muted:#6f7991; }
+* { box-sizing:border-box; }
+body { margin:0; background:#fff; color:var(--ink); font-family:Inter, Arial, sans-serif; }
+button,input { font:inherit; }
+.topbar { height:86px; display:flex; align-items:center; justify-content:space-between; padding:0 16px; }
+.brand { display:flex; align-items:center; gap:11px; }
+.brand-mark { width:44px; height:44px; border-radius:50%; background:var(--orange); color:white; display:grid; place-items:center; }
+.brand-mark svg { width:30px; height:30px; }
+.league-name { color:#3566a1; font-size:13px; letter-spacing:2.2px; font-weight:800; }
+.team-name { color:#14284d; font-family:'Barlow Condensed', Impact, sans-serif; font-size:24px; line-height:1; font-weight:800; }
+.header-actions { display:flex; align-items:center; gap:12px; }
+.icon-button { width:24px; height:24px; border:2px solid #263857; border-radius:50%; background:white; color:#263857; font-weight:800; padding:0; }
+.refresh { border:0; background:transparent; color:#b93416; font-weight:800; font-size:13px; }
+.refresh span { display:inline-grid; place-items:center; width:20px; height:20px; border:1.5px solid #b93416; border-radius:50%; margin-right:5px; }
+.subbar { height:36px; border-top:1px solid #eee; border-bottom:1px solid #f0f0f0; display:flex; align-items:center; padding:0 16px; }
+.sheet-status { color:#4f6488; font-size:12px; font-weight:700; }
+.sheet-icon { color:#3f72a8; margin-right:6px; }
+.week-nav { display:flex; align-items:center; height:69px; gap:9px; padding:0 24px; }
+.week-nav button { height:40px; min-width:66px; border:0; border-radius:22px; background:#e9edf4; color:#5e6b82; font-family:'Barlow Condensed', Impact, sans-serif; font-size:18px; font-weight:800; }
+.week-nav .active-week { background:#20325a; color:white; box-shadow:0 8px 18px rgba(23,40,74,.13); }
+.week-nav .season-button { background:#142747; color:white; min-width:92px; }
+.dashboard { padding:0 16px 32px; }
+.scorecard { min-height:218px; border-radius:24px; color:white; padding:19px 18px 16px; background:radial-gradient(circle at 83% 60%, rgba(208,74,64,.48), transparent 28%), linear-gradient(120deg,#20375f 0%,#17294c 70%,#50354b 100%); box-shadow:0 12px 20px rgba(31,48,81,.10); }
+.score-labels { display:flex; justify-content:space-between; font-family:'Barlow Condensed', Impact, sans-serif; font-size:14px; letter-spacing:1.4px; }
+.score-main { display:flex; align-items:center; height:89px; }
+.score-main strong { font-family:'Barlow Condensed', Impact, sans-serif; font-size:72px; line-height:1; }
+.score-main span { margin-left:9px; font-family:'Barlow Condensed', Impact, sans-serif; font-size:18px; }
+.projection { color:#f1a48e; font-size:14px; }
+.projection b { color:#50d8ef; }
+.stats-grid { display:grid; grid-template-columns:repeat(3,1fr); margin-top:25px; }
+.stats-grid > div { display:flex; flex-direction:column; }
+.stat-label { font-size:11px; font-weight:800; }.stat-label b{font-size:10px}.red{color:#fb6041}.green{color:#20b878}.cyan{color:#42bdea}
+.stats-grid strong { margin-top:8px; font-size:20px; }
+.roster-section { padding-top:29px; }
+.roster-section h2 { font-family:'Barlow Condensed', Impact, sans-serif; font-size:15px; letter-spacing:1.7px; margin:0 0 13px; }
+.slot-list { display:flex; flex-direction:column; gap:10px; }
+.slot { min-height:74px; border:2px dashed #dfe3ea; border-radius:21px; display:grid; grid-template-columns:39px 1fr; align-items:center; padding:0 20px 0 10px; color:#72829d; }
+.slot-number { width:32px; height:32px; border-radius:50%; background:#edf1f7; display:grid; place-items:center; color:#5d6d88; font-family:'Barlow Condensed', Impact, sans-serif; font-weight:800; font-size:20px; }
+.drag-tip { font-size:11px; color:#697993; margin:20px 0 24px; }
+.sub-copy { color:#687894; font-size:12px; margin:-4px 0 13px; }
+.pool-heading { display:flex; justify-content:space-between; margin-top:28px; }
+.pool-heading span { font-family:Inter, sans-serif; font-size:11px; letter-spacing:0; color:#687794; }
+.search-box { height:58px; border:1.5px solid #dfe4eb; border-radius:30px; display:flex; align-items:center; padding:0 15px; color:#7d8aa1; margin-bottom:13px; }
+.search-box span { font-size:29px; transform:rotate(-20deg); }.search-box input{border:0;outline:0;width:100%;padding:0 10px;color:#273858}.search-box input::placeholder{color:#748199}
+.player-list { display:flex; flex-direction:column; gap:8px; }
+.player-row { min-height:82px; border:1px solid #edf0f4; border-radius:17px; display:grid; grid-template-columns:52px 1fr 95px 70px 38px; align-items:center; padding:8px 10px; box-shadow:0 3px 10px rgba(28,42,69,.04); }
+.player-position { width:44px; height:44px; border-radius:50%; background:#eef2f7; display:grid; place-items:center; font-family:'Barlow Condensed',Impact,sans-serif; font-weight:800; font-size:14px; }
+.player-name { font-family:'Barlow Condensed',Impact,sans-serif; font-size:16px; }.player-name span{color:#5c6880}.player-stats{font-size:10px;font-weight:800;color:#56647d}.player-stats .red,.player-stats .green,.player-stats .cyan{font-size:12px}
+.projected { font-family:'Barlow Condensed',Impact,sans-serif; font-size:22px; text-align:right; }.player-row button{width:32px;height:32px;border:0;border-radius:50%;background:#edf1f7;color:#5d6e8c;font-size:23px;line-height:1;margin-left:auto}
+@media (min-width:800px){.topbar,.subbar{padding-left:32px;padding-right:32px}.week-nav{padding-left:32px}.dashboard{max-width:1000px;margin:auto}.scorecard{min-height:255px}.player-row{grid-template-columns:52px 1fr 180px 100px 38px}}
